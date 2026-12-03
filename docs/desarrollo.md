@@ -132,8 +132,15 @@ public ResponseEntity&lt;?&gt; login(@RequestBody LoginRequest request) {
 <div style="background: rgba(179, 136, 255, 0.06); border: 1px solid rgba(179, 136, 255, 0.25); border-radius: 16px; padding: 20px 24px; margin-bottom: 20px;">
   <h2 style="margin-top: 0; color: #d1c4e9; font-size: 1.25rem;">8.6. Repositorio del proyecto</h2>
   <ul style="margin-bottom: 0;">
-    <li><strong>Repositorios en GitHub:</strong> Organizados por componente — <code>ProyectoDamMovil</code> (<code>DiegoxPurge/ProyectoDamMovil</code>, carpeta <code>projectdammobile</code>) para la aplicación móvil en Flutter, <code>ProyectoDamSOLE</code> para escritorio y <code>documentacion-pi</code> para la documentación — con el código fuente actualizado y accesible para la revisión.</li>
+    <li><strong>Enlaces a los repositorios en GitHub:</strong>
+      <ul>
+        <li><strong>Aplicación de escritorio (C# / WPF):</strong> <code>ProyectoDamSOLE</code> — <a href="https://github.com/markoperisic006-lang/ProyectoDamSOLE.git" target="_blank" rel="noopener noreferrer">https://github.com/markoperisic006-lang/ProyectoDamSOLE.git</a>.</li>
+        <li><strong>Documentación técnica (MkDocs):</strong> <code>documentacion-pi</code> — <a href="https://github.com/sandra437203/documentacion-pi.git" target="_blank" rel="noopener noreferrer">https://github.com/sandra437203/documentacion-pi.git</a>.</li>
+        <li><strong>Aplicación móvil (Flutter):</strong> <code>ProyectoDamMovil</code> — <a href="https://github.com/DiegoxPurge/ProyectoDamMovil" target="_blank" rel="noopener noreferrer">https://github.com/DiegoxPurge/ProyectoDamMovil</a> (carpeta <code>projectdammobile</code>).</li>
+        <li><strong>Backend (Spring Boot):</strong> <a href="https://github.com/TU-USUARIO-O-ORG/TU-REPO-BACKEND" target="_blank" rel="noopener noreferrer">https://github.com/TU-USUARIO-O-ORG/TU-REPO-BACKEND</a> (si está en repositorio propio).</li>
+      </ul>
+    </li>
     <li><strong>Organización y ramas:</strong> Trabajo estructurado sobre la rama principal (<code>main</code>) y coordinación de tareas mediante el tablero Kanban de <strong>GitHub Projects</strong>.</li>
-    <li><strong>Historial de commits:</strong> Commits incrementales registrados en los repositorios (incluyendo el commit inicial de <code>projectdammobile</code> y los avances de los <strong>Sprints 1 a 3</strong>).</li>
+    <li><strong>Historial de commits:</strong> Commits incrementales registrados en los repositorios con los avances de los <strong>Sprints 1 a 3</strong> y el código actualizado y accesible para su revisión.</li>
   </ul>
 </div>
