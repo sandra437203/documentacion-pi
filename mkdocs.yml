@@ -1,0 +1,48 @@
+site_name: Documentacion PI
+
+theme:
+  name: material
+  language: es
+  logo: img/logo-moscodays.png
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+    - scheme: default
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Inicio: index.md
+  - 1. Presentación: presentacion.md
+  - 2. Caracterización: caracterizacion.md
+  - 3. Requisitos: analisis-requisitos.md
+  - 4. Diseño: diseno-solucion.md
+  - 5. Planificación: planificacion.md
+  - 6. Modelo datos: modelo_datos.md
+  - 7. Arquitectura: arquitectura.md
+  - 8. Desarrollo: desarrollo.md
+  - 9. Pruebas: pruebas.md
+  - 10. Seguridad: seguridad.md
+  - 11. Implantación: puesta_marcha.md
+  - 12. Manuales: manuales.md
+  - 13. Conclusiones: conclusiones.md
